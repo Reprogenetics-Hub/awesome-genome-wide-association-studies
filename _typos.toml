@@ -1,5 +1,7 @@
 
 [default.extend-words]
+EHR = "EHR"  # electronic health record
+Sice = "Sice"  # PRSice software
 # words that should not be corrected
 
 
